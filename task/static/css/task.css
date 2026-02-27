@@ -1,0 +1,55 @@
+#tabledata {
+    width: 70%;
+    height: 40%;
+    overflow-y: auto;
+    text-wrap: initial;
+    scroll-snap-type: y mandatory;
+
+}
+
+html {
+    background-color: darkblue;
+}
+body {
+    background-color: darkblue;
+}
+
+#mainTable th {
+    position: sticky;
+    background-color: lightblue;
+    color: black;
+    top: 0;
+}
+
+#mainTable tr {
+    scroll-snap-align: start;
+}
+
+#mainTable tr:nth-of-type(even){
+    background-color: blue;
+    /* color: blue; */
+}
+
+#error {
+    color: red;
+}
+#succes {
+    color: greenyellow;
+}
+
+
+
+@media screen and (max-width: 600px) {
+    /* Styles for screens smaller than 600px wide */
+    body {
+        max-width: 100%;
+    }
+    .container {
+        flex-direction: column;
+    }
+    #tabledata {
+        width: 90%;
+        height: 90%;
+        overflow-y: auto;
+    }
+}
