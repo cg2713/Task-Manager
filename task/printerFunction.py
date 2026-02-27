@@ -1,6 +1,6 @@
 import subprocess
 
-exePath = "C:/Users/2713c/source/repos/printer_API/printer_API/bin/x64/Release/printer_API.exe"
+exePath = "printer_app\printer_API.exe"
 
 # recordType = "TASK"
 # subject = "Test"
